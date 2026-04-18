@@ -1,0 +1,152 @@
+{
+  "image 1": {
+    "patient_data": {
+      "name": "SMITH, JOHN",
+      "age": "73Y",
+      "gender": "M",
+      "date": "09/20/00",
+      "lab": "Workplace General"
+    },
+    "biomarkers": [
+      {
+        "test": "SODIUM",
+        "value": "134",
+        "range": "136-146",
+        "status": "Low"
+      },
+      {
+        "test": "POTASSIUM",
+        "value": "4.9",
+        "range": "3.8-4.8",
+        "status": "High"
+      },
+      {
+        "test": "CHLORIDE",
+        "value": "102",
+        "range": "98-108",
+        "status": "Normal"
+      },
+      {
+        "test": "TOTAL CO2",
+        "value": "25.4",
+        "range": "24-32",
+        "status": "Normal"
+      },
+      {
+        "test": "GLUCOSE",
+        "value": "151",
+        "range": "70-110",
+        "status": "High"
+      },
+      {
+        "test": "BUN",
+        "value": "30",
+        "range": "7-22",
+        "status": "High"
+      },
+      {
+        "test": "CALC OSMO",
+        "value": "277",
+        "range": "275-295",
+        "status": "Normal"
+      },
+      {
+        "test": "CREATININE",
+        "value": "1.4",
+        "range": "0.4-1.5",
+        "status": "Normal"
+      },
+      {
+        "test": "B/C RATIO",
+        "value": "21",
+        "range": "6-20",
+        "status": "High"
+      },
+      {
+        "test": "CALCIUM",
+        "value": "8.9",
+        "range": "8.7-10.2",
+        "status": "Normal"
+      },
+      {
+        "test": "TOTAL BILI",
+        "value": "0.35",
+        "range": "0.0-1.0",
+        "status": "Normal"
+      },
+      {
+        "test": "TOTAL PROT",
+        "value": "7.5",
+        "range": "6.5-8.2",
+        "status": "Normal"
+      },
+      {
+        "test": "ALBUMIN",
+        "value": "3.0",
+        "range": "3.4-4.3",
+        "status": "Low"
+      },
+      {
+        "test": "ALK PHOS",
+        "value": "118",
+        "range": "50-136",
+        "status": "Normal"
+      },
+      {
+        "test": "GOT(AST)",
+        "value": "29",
+        "range": "15-37",
+        "status": "Normal"
+      },
+      {
+        "test": "GPT(ALT)",
+        "value": "33",
+        "range": "30-65",
+        "status": "Normal"
+      },
+      {
+        "test": "MAGNESIUM",
+        "value": "2.1",
+        "range": "1.7-2.6",
+        "status": "Normal"
+      },
+      {
+        "test": "CHOLESTERO",
+        "value": "138",
+        "range": "<200",
+        "status": "Normal"
+      },
+      {
+        "test": "TRIGLYCERI",
+        "value": "58",
+        "range": "30-200",
+        "status": "Normal"
+      },
+      {
+        "test": "HDL CHOL",
+        "value": "43",
+        "range": "32-72",
+        "status": "Normal"
+      },
+      {
+        "test": "VLDL CHOL",
+        "value": "12",
+        "range": "<40",
+        "status": "Normal"
+      },
+      {
+        "test": "LDL CHOL",
+        "value": "83",
+        "range": "<130",
+        "status": "Normal"
+      },
+      {
+        "test": "RISK RATIO",
+        "value": "3.21",
+        "range": "<=1",
+        "status": "High"
+      }
+    ],
+    "summary": "Patient lab report with some values outside normal ranges."
+  }
+}
